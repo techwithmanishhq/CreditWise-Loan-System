@@ -1,0 +1,6 @@
+numpy	Numerical calculations
+pandas	Data handling and cleaning
+matplotlib	Visualizations
+seaborn	Statistical charts
+scikit-learn	ML algorithms and evaluation
+jupyter	Running the notebook
