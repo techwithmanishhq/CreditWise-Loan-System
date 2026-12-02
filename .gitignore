@@ -1,0 +1,39 @@
+# Python cache
+__pycache__/
+*.py[cod]
+
+# JupyterLab / Notebook
+.ipynb_checkpoints/
+.virtual_documents/
+
+# Anaconda / Python environments
+anaconda/
+.venv/
+venv/
+env/
+conda-meta/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# CreditWise dataset
+loan_approval_data.csv
+
+# Other datasets
+*.xlsx
+*.xls
+
+# VS Code
+.vscode/
+
+# Temporary files
+*.tmp
+*.bak
+*~
+
+# Windows / macOS files
+Thumbs.db
+desktop.ini
+.DS_Store
